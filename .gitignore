@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.pyc
+eval/results.json
+eval/flask_results.json
